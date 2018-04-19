@@ -1,0 +1,4 @@
+- Installation
+- Getting Started
+- Documentation
+  - GUI Images Specification
