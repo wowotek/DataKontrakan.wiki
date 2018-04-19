@@ -1,5 +1,7 @@
 ## GUI Image Specification
 ---
+Below are the specification of Each image used in JFrame.
+---
 1. _**`Form_data_kontrakan`**_
     1. Main Logo
         - _**`LogoBesar.png`**_
