@@ -1,5 +1,3 @@
-## GUI Image Specification
----
 Below are the specification of Each image used in JFrame.
 ---
 1. _**`Form_data_kontrakan`**_
